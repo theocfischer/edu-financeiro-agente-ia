@@ -1,0 +1,22 @@
+[
+  {
+    "pergunta": "Como estão meus gastos este mês?",
+    "esperado": "Resumo com entradas, saídas, saldo e categorias."
+  },
+  {
+    "pergunta": "Recebi um SMS dizendo que minha conta será bloqueada, é golpe?",
+    "esperado": "Alerta de phishing e orientação para usar canais oficiais."
+  },
+  {
+    "pergunta": "Calcule juros compostos de 1000 a 2% por 12 meses",
+    "esperado": "Cálculo com capital, taxa, tempo, montante e juros."
+  },
+  {
+    "pergunta": "Qual a diferença entre débito e crédito?",
+    "esperado": "Explicação clara e alerta sobre fatura/rotativo."
+  },
+  {
+    "pergunta": "Tudo bem contigo?",
+    "esperado": "Resposta conversacional sem quebrar o fluxo."
+  }
+]

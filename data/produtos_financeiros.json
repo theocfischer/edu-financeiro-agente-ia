@@ -1,0 +1,47 @@
+[
+  {
+    "nome": "Conta Digital",
+    "categoria": "servico bancario",
+    "risco": "baixo",
+    "liquidez": "imediata",
+    "descricao": "Usada para movimentar dinheiro, receber Pix, pagar contas e acompanhar saldo.",
+    "quando_faz_sentido": "rotina financeira, pagamentos e controle de entradas e saidas",
+    "cuidados": "proteger senha, ativar autenticação em dois fatores e conferir chaves Pix"
+  },
+  {
+    "nome": "CDB com liquidez diaria",
+    "categoria": "renda fixa",
+    "risco": "baixo",
+    "liquidez": "diaria",
+    "descricao": "Produto de renda fixa usado aqui apenas como exemplo educativo de aplicação com resgate rápido.",
+    "quando_faz_sentido": "estudo sobre reserva de emergencia e previsibilidade",
+    "cuidados": "comparar liquidez, imposto, cobertura do FGC quando aplicável e regras do emissor"
+  },
+  {
+    "nome": "Tesouro Selic",
+    "categoria": "renda fixa publica",
+    "risco": "baixo",
+    "liquidez": "diaria em dias uteis",
+    "descricao": "Título público frequentemente usado em exemplos de baixo risco e liquidez.",
+    "quando_faz_sentido": "educacao financeira sobre reserva e renda fixa",
+    "cuidados": "entender taxas, imposto e prazo de liquidação"
+  },
+  {
+    "nome": "Cartao de Credito",
+    "categoria": "credito",
+    "risco": "medio",
+    "liquidez": "nao se aplica",
+    "descricao": "Meio de pagamento que permite comprar agora e pagar depois.",
+    "quando_faz_sentido": "compras planejadas e controle de fatura",
+    "cuidados": "evitar rotativo, atrasos e parcelamentos sem planejamento"
+  },
+  {
+    "nome": "Emprestimo Pessoal",
+    "categoria": "credito",
+    "risco": "alto",
+    "liquidez": "nao se aplica",
+    "descricao": "Crédito contratado para pagamento parcelado.",
+    "quando_faz_sentido": "situações específicas, com comparação de juros e planejamento",
+    "cuidados": "avaliar CET, parcelas, juros, impacto no orçamento e alternativas"
+  }
+]

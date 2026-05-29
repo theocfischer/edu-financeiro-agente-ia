@@ -1,0 +1,21 @@
+{
+  "nome": "Cliente Simulado",
+  "idade": 22,
+  "renda_mensal": 1800.0,
+  "objetivo_principal": "montar reserva de emergencia",
+  "perfil_financeiro": "conservador",
+  "tolerancia_risco": "baixa",
+  "prazo_objetivo_meses": 12,
+  "preferencias_atendimento": [
+    "linguagem simples",
+    "explicacoes curtas",
+    "exemplos praticos",
+    "alertas claros quando houver risco"
+  ],
+  "limites_do_agente": [
+    "nao recomendar investimento especifico",
+    "nao prometer rentabilidade",
+    "nao solicitar senhas, tokens ou dados bancarios reais",
+    "nao substituir consultoria profissional"
+  ]
+}

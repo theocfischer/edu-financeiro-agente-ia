@@ -1,0 +1,93 @@
+[
+  {
+    "id": "orcamento",
+    "titulo": "Organização do orçamento",
+    "perguntas_relacionadas": [
+      "Como organizar meu orçamento?",
+      "Como controlar meus gastos?",
+      "Como separar necessidades e desejos?",
+      "Como saber se estou gastando demais?"
+    ],
+    "conteudo": "Orçamento pessoal é o acompanhamento das entradas e saídas de dinheiro. Uma forma simples de começar é separar os gastos em essenciais, variáveis e não essenciais. O objetivo não é cortar tudo, mas enxergar para onde o dinheiro está indo e decidir melhor.",
+    "resposta_curta": "Comece registrando tudo que entra e sai. Depois separe os gastos em essenciais, variáveis e não essenciais. Se sobrar pouco dinheiro no fim do mês, procure primeiro os gastos recorrentes e os pequenos gastos repetidos."
+  },
+  {
+    "id": "regra_50_30_20",
+    "titulo": "Regra 50/30/20",
+    "perguntas_relacionadas": [
+      "O que é a regra 50 30 20?",
+      "Como dividir minha renda?",
+      "Quanto guardar por mês?"
+    ],
+    "conteudo": "A regra 50/30/20 é uma referência simples: até 50% para necessidades, até 30% para desejos e cerca de 20% para reserva, investimentos ou pagamento de dívidas. Ela não é uma lei fixa; deve ser adaptada à realidade de cada pessoa.",
+    "resposta_curta": "A regra 50/30/20 divide a renda em necessidades, desejos e reserva. Ela serve como guia, não como obrigação. Para rendas apertadas, o primeiro passo pode ser guardar pouco, mas com constância."
+  },
+  {
+    "id": "reserva_emergencia",
+    "titulo": "Reserva de emergência",
+    "perguntas_relacionadas": [
+      "O que é reserva de emergência?",
+      "Quanto preciso guardar?",
+      "Como começar uma reserva?"
+    ],
+    "conteudo": "Reserva de emergência é um valor separado para imprevistos. Ela reduz a necessidade de usar crédito caro quando aparece uma despesa inesperada. Em geral, ela deve priorizar segurança e liquidez.",
+    "resposta_curta": "Reserva de emergência é dinheiro guardado para imprevistos. Para começar, defina um valor mensal realista, mesmo pequeno, e mantenha em algo seguro e fácil de resgatar."
+  },
+  {
+    "id": "juros",
+    "titulo": "Juros simples e compostos",
+    "perguntas_relacionadas": [
+      "O que são juros compostos?",
+      "Qual a diferença entre juros simples e compostos?",
+      "Como calcular juros?",
+      "O que é montante?"
+    ],
+    "conteudo": "Juros simples crescem sempre sobre o valor inicial. Juros compostos crescem sobre o valor acumulado, ou seja, os juros de um período entram no cálculo do próximo. Isso pode acelerar ganhos ou dívidas.",
+    "resposta_curta": "Juros simples usam sempre o valor inicial como base. Juros compostos usam o valor acumulado. Por isso, em dívidas, os compostos podem crescer rápido; em investimentos, podem favorecer o longo prazo."
+  },
+  {
+    "id": "debito_credito",
+    "titulo": "Débito e crédito",
+    "perguntas_relacionadas": [
+      "Qual a diferença entre débito e crédito?",
+      "Quando usar cartão de crédito?",
+      "Cartão de crédito é ruim?"
+    ],
+    "conteudo": "Débito usa o dinheiro disponível na conta. Crédito permite pagar depois, mas exige controle de fatura, limite e vencimento. O risco principal do crédito é tratar limite como renda.",
+    "resposta_curta": "Débito usa dinheiro que já está na conta. Crédito joga o pagamento para depois. O cartão não é necessariamente ruim, mas vira problema quando a fatura passa da renda disponível."
+  },
+  {
+    "id": "seguranca",
+    "titulo": "Segurança financeira digital",
+    "perguntas_relacionadas": [
+      "Como evitar golpes financeiros?",
+      "Recebi um link suspeito, o que faço?",
+      "Como saber se é golpe?",
+      "Como me proteger no Pix?"
+    ],
+    "conteudo": "Golpes financeiros geralmente usam urgência, medo, promessa de ganho fácil ou links falsos. O usuário deve evitar clicar em links suspeitos, não informar senhas ou códigos e sempre conferir canais oficiais.",
+    "resposta_curta": "Desconfie de mensagens urgentes, links encurtados, promessa de dinheiro fácil e pedidos de código. Nunca envie senha ou token. Acesse banco e serviços financeiros pelo app ou site oficial."
+  },
+  {
+    "id": "perfil_conservador",
+    "titulo": "Perfil conservador",
+    "perguntas_relacionadas": [
+      "O que é perfil conservador?",
+      "Tenho perfil conservador?",
+      "O que significa baixa tolerância a risco?"
+    ],
+    "conteudo": "Perfil conservador prioriza segurança, previsibilidade e menor exposição a perdas. Isso não significa ausência total de risco, mas preferência por produtos mais estáveis e fáceis de entender.",
+    "resposta_curta": "Perfil conservador é aquele que prioriza segurança e previsibilidade. Para esse perfil, faz sentido estudar liquidez, risco, prazo e custos antes de qualquer decisão."
+  },
+  {
+    "id": "produtos",
+    "titulo": "Produtos financeiros básicos",
+    "perguntas_relacionadas": [
+      "Quais produtos financeiros existem?",
+      "Explique CDB, Tesouro Selic e cartão",
+      "O que é conta digital?"
+    ],
+    "conteudo": "Produtos financeiros têm finalidades diferentes. Conta digital serve para movimentação. Renda fixa pode ser usada em estudos sobre reserva e previsibilidade. Crédito deve ser analisado com cuidado, especialmente juros e CET.",
+    "resposta_curta": "Cada produto tem uma função. Conta digital organiza movimentações; renda fixa é usada em exemplos de previsibilidade; cartão e empréstimo exigem cuidado com juros e prazo."
+  }
+]

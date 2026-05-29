@@ -1,0 +1,16 @@
+data,descricao,categoria,valor,tipo,recorrente
+2026-05-01,Bolsa/Salário,renda,1800.00,entrada,sim
+2026-05-02,Aluguel,moradia,680.00,saida,sim
+2026-05-03,Mercado,alimentacao,315.40,saida,nao
+2026-05-04,Transporte público,transporte,145.00,saida,sim
+2026-05-06,Internet,contas,99.90,saida,sim
+2026-05-07,Delivery,lazer,58.90,saida,nao
+2026-05-09,Farmácia,saude,42.50,saida,nao
+2026-05-11,Streaming,lazer,29.90,saida,sim
+2026-05-13,Compra online,compras,189.90,saida,nao
+2026-05-15,Freela de suporte técnico,renda_extra,250.00,entrada,nao
+2026-05-18,Material de estudo,educacao,65.00,saida,nao
+2026-05-20,Pix recebido,renda_extra,90.00,entrada,nao
+2026-05-22,Restaurante,lazer,76.00,saida,nao
+2026-05-25,Mercado,alimentacao,204.30,saida,nao
+2026-05-27,Conta de luz,contas,88.70,saida,sim
